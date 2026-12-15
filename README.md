@@ -139,11 +139,12 @@ Each folder currently contains only an empty `.gitkeep` file because Git does no
 
 Run the starter script with `python main.py`. It prints `Welcome to BankOps Copilot!` and uses only Python built-ins. This verifies the Python entry point only; there are no application services, pipelines, migrations, or deployment scripts yet.
 
-Development will follow **Learn â†’ Implement â†’ Check â†’ Reflect**. Each milestone will document its prerequisites, implementation evidence, measured results, remaining limitations, and the learner's understanding before advancing. The next implementation milestone is complaint ingestion, after confirming the repository foundation and learning checkpoint.
+Development will follow **Learn, Implement, Check, Reflect**. Each milestone will document its prerequisites, implementation evidence, measured results, remaining limitations, and the learner's understanding before advancing. The next implementation milestone is complaint ingestion, after confirming the repository foundation and learning checkpoint.
 
 ## Author
 
-**Vedant Bajaj** â€” Data Engineering and AI Engineering.
+**Vedant Bajaj** - Data Engineering and AI Engineering.
 
 Built to demonstrate how reliable data pipelines, evaluated AI workflows, and explicit authorization boundaries can support banking operations.
+
 
